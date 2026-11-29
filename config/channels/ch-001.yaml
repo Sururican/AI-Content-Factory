@@ -1,0 +1,33 @@
+channel_id: CH-001
+brand: HalloMinute
+niche: German language education
+target_audience: International German learners
+cefr_levels:
+  - A1
+  - A2
+  - B1
+  - B2
+teaching_language: de
+explanation_language: en
+platforms:
+  - YouTube Shorts
+  - TikTok
+  - Instagram Reels
+video:
+  aspect_ratio: "9:16"
+  width: 1080
+  height: 1920
+content_types:
+  - animated dialogues
+  - short stories
+  - vocabulary
+  - grammar
+  - pronunciation
+  - quizzes
+brand_colors:
+  navy: "#122238"
+  yellow: "#FFCE46"
+  red: "#F34B4B"
+  white: "#FFFFFF"
+slogan: "Learn German. One minute at a time."
+brand_assets_path: assets/brands/ch-001
